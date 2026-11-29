@@ -1,8 +1,8 @@
 Hi! I'm ifp.
 
-I work across Developer Tooling, Gameplay Systems, Networking, and Spatial Audio Engineering.
+I work across Developer Tooling, Gameplay Systems, Networking, and Spatial Audio R&D Engineering.
 
-I’m currently researching frequency-dependent analytic mesh projection for 10th-order Ambisonics.  
+I’m researching stateless multi-band sound field simulation using geometric projection and planar diffraction modelling.  
 I'm also working on a hybrid ECS scheduler [AmbiECS](https://github.com/ifpCD/AmbiECS), and a packet-centric networking framework [PacketWarden](https://github.com/ifpCD/PacketWarden).  
 
 I've worked on a [total-conversion modification](https://github.com/Tarkov-Lambda/Lambda-Project) (derivative of **Counter-Strike**) for **Escape From Tarkov**.  
